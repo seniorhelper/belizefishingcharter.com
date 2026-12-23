@@ -191,7 +191,7 @@ section{position:relative}
   <a class="btn btn-coral" href="#book" style="margin-top:16px;justify-content:center" onclick="toggleMenu()">Book Your Trip</a>
 </div>
 
-<style>.hero{min-height:clamp(470px,72vh,660px)}</style>
+<style>.hero{min-height:clamp(470px,72vh,660px)}.hero-inner{padding-top:40px}</style>
 <!-- ============ HERO ============ -->
 <section class="hero">
   <img class="hero-img-fallback" src="/images/belize-fishing-charter-hero.svg" width="1600" height="900" alt="Illustration of a flats skiff and a jumping tarpon off a Belize caye" fetchpriority="high">
@@ -386,9 +386,10 @@ section{position:relative}
 .slam-photo{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow);position:relative;aspect-ratio:4/5;background:linear-gradient(160deg,var(--sea-2),var(--sea-deep))}
 .slam-photo img{width:100%;height:100%;object-fit:cover}
 .slam-photo-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:20px;font-size:13px;color:#fff;background:linear-gradient(transparent,rgba(6,43,58,.85));font-weight:600}
-.slam-badge{position:absolute;bottom:-24px;left:-24px;background:var(--coral);color:#fff;border-radius:18px;padding:20px 22px;max-width:230px;box-shadow:var(--shadow)}
+.slam-badge{position:absolute;z-index:3;bottom:-24px;left:-24px;background:var(--coral);color:#fff;border-radius:18px;padding:20px 22px;max-width:230px;box-shadow:var(--shadow)}
 .slam-badge-k{display:block;font-family:'Spectral',serif;font-size:2.6rem;font-weight:600;line-height:1}
 .slam-badge-l{display:block;font-size:12.5px;line-height:1.4;margin-top:6px;font-weight:500}
+@media(min-width:901px){.slam-photo-cap{text-align:right}}
 @media(max-width:900px){.slam-inner{grid-template-columns:1fr;gap:40px}.slam-badge{position:static;margin-top:20px;max-width:none}}
 </style>
 
