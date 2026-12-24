@@ -12,7 +12,7 @@
   --coral-deep:#D9502F;
   --ink:#08222E;
   --ink-soft:#33505C;
-  --muted:#5E7681;
+  --muted:#536A75;
   --line:#D9CFB8;
   --line-sea:rgba(255,255,255,.14);
   --shadow:0 2px 8px rgba(6,43,58,.08),0 18px 44px rgba(6,43,58,.12);
@@ -126,3 +126,4 @@ footer{background:var(--sea-deep);color:rgba(255,255,255,.72)}
 .box .btn-coral{color:#fff!important}
 @media(max-width:640px){.tool .row{grid-template-columns:1fr}.months{grid-template-columns:repeat(6,1fr)}.btns .btn{flex:1 1 100%;justify-content:center}}
 @media(max-width:820px){.foot-top{grid-template-columns:1fr 1fr}}@media(max-width:520px){.foot-top{grid-template-columns:1fr}}
+.eyebrow,.intro-body a{color:#117480}.hero .eyebrow,.slam .eyebrow,.final-cta .eyebrow{color:var(--lagoon-lt)}.scx-note a{text-decoration:underline}

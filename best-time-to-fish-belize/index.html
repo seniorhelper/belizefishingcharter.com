@@ -24,6 +24,11 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CJNQ71JY3T"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CJNQ71JY3T');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <header>
@@ -76,7 +81,7 @@
 </div>
 
 <h2>The full calendar</h2>
-<div class="tbl"><table class="cal" id="ct">
+<div class="tbl" tabindex="0" role="region" aria-label="Scrollable table"><table class="cal" id="ct">
 <tr><th>Species</th><th>Jan</th><th>Feb</th><th>Mar</th><th>Apr</th><th>May</th><th>Jun</th><th>Jul</th><th>Aug</th><th>Sep</th><th>Oct</th><th>Nov</th><th>Dec</th></tr>
 <tr data-k="flats"><td>Bonefish</td><td class="y" data-m="0">Yes</td><td class="y" data-m="1">Yes</td><td class="y" data-m="2">Yes</td><td class="y" data-m="3">Yes</td><td class="y" data-m="4">Yes</td><td class="y" data-m="5">Yes</td><td class="y" data-m="6">Yes</td><td class="y" data-m="7">Yes</td><td class="y" data-m="8">Yes</td><td class="y" data-m="9">Yes</td><td class="y" data-m="10">Yes</td><td class="y" data-m="11">Yes</td></tr>
 <tr data-k="flats"><td>Permit</td><td class="y" data-m="0">Yes</td><td class="y" data-m="1">Yes</td><td class="y" data-m="2">Yes</td><td class="y" data-m="3">Yes</td><td class="y" data-m="4">Yes</td><td class="y" data-m="5">Yes</td><td class="y" data-m="6">Yes</td><td class="y" data-m="7">Yes</td><td class="y" data-m="8">Yes</td><td data-m="9">-</td><td data-m="10">-</td><td data-m="11">-</td></tr>
@@ -96,7 +101,7 @@
 <p class="src">"Yes" means the <a href="https://larubeya.com/placencia-belize-fishing-calendar" rel="noopener nofollow" target="_blank">La Rubeya calendar for Placencia</a> names that fish for that month. A dash means it was not named, not that it is impossible. We grouped the snappers and jacks into one row each, and read "stays from the month before" where the calendar says so. Lobster dates are the 2026 closure.</p>
 
 <h2>Flats: bonefish, permit and tarpon</h2>
-<div class="tbl"><table>
+<div class="tbl" tabindex="0" role="region" aria-label="Scrollable table"><table>
 <tr><th>Fish</th><th>Usual advice for San Pedro</th><th>Plan around it</th></tr>
 <tr><td>Bonefish</td><td>All year, stronger April to October</td><td>Any trip. The fish to start with</td></tr>
 <tr><td>Permit</td><td>All year, best February to May</td><td>Two or more days, so a windy one does not end it</td></tr>
@@ -106,7 +111,7 @@
 <p>Guides do not all agree. Some charters date the tarpon run from March, others from May. Mahi-mahi is the same: you will see December to April from one boat and April to May from another. Treat any calendar, ours included, as a starting point and ask, "What did you catch last year in my week?"</p>
 
 <h2>Weather by season</h2>
-<div class="tbl"><table>
+<div class="tbl" tabindex="0" role="region" aria-label="Scrollable table"><table>
 <tr><th>When</th><th>What the weather service shows</th><th>What it means on a boat</th></tr>
 <tr><td>November to April</td><td>Dry season, driest in April</td><td>The easiest months to plan. Wind can still move a flats day to sheltered water</td></tr>
 <tr><td>May</td><td>Dry season ends</td><td>A favorite for value: fewer visitors, all three slam fish around</td></tr>
@@ -168,6 +173,7 @@
       <span>Powered by <a href="https://eyetoad.com" rel="nofollow">Eye To Ad Media</a></span>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 <script>function toggleMenu(){document.getElementById("mm").classList.toggle("open")}</script>
 <script>
